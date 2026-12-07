@@ -1,6 +1,6 @@
 ﻿# Booksville Books — system design
 
-My system-design contribution to a group project for COM155 Business Information Systems at Ulster University, 2025/26.
+My system-design contribution to a group project for COM155 Business Information Systems at Ulster University, 2025/26. Submitted in May 2026 and uploaded here in November 2026.
 
 ## My contribution
 
